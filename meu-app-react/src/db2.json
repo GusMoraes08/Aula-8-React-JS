@@ -1,0 +1,22 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Chocolate ao Leite",
+      "preco": 8.5,
+      "imagem": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 2,
+      "nome": "Bala de Morango",
+      "preco": 3.0,
+      "imagem": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 3,
+      "nome": "Pirulito Colorido",
+      "preco": 2.5,
+      "imagem": "https://via.placeholder.com/150"
+    }
+  ]
+}

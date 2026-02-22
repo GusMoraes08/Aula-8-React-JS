@@ -1,0 +1,14 @@
+{
+  "filmes": [
+    { "id": 1, "titulo": "Duna: Parte 2", "nota": 9.2 },
+    { "id": 2, "titulo": "Oppenheimer", "nota": 9.0 },
+    { "id": 3, "titulo": "Pobres Criaturas", "nota": 8.8 },
+    { "id": 4, "titulo": "Godzilla e Kong", "nota": 8.5 },
+    { "id": 5, "titulo": "Kung Fu Panda 4", "nota": 8.3 },
+    { "id": 6, "titulo": "Wonka", "nota": 8.2 },
+    { "id": 7, "titulo": "Madame Teia", "nota": 7.9 },
+    { "id": 8, "titulo": "Aquaman 2", "nota": 7.8 },
+    { "id": 9, "titulo": "Jogos Vorazes", "nota": 7.7 },
+    { "id": 10, "titulo": "Missão Impossível", "nota": 7.6 }
+  ]
+}
